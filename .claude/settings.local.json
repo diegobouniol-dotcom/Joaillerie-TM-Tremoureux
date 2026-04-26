@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --yes create-next-app@latest joaillerie-tremoureux --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-eslint --use-npm --turbopack --yes)",
+      "Bash(npm install *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
